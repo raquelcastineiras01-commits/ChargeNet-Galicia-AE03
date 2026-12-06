@@ -5,6 +5,7 @@ Proyecto final de Bases de Datos y Big Data.
 Universidad Intercontinental de la Empresa (UIE).
 Grado en Ingeniería de la Empresa.
 Curso 2026/2027.
+**Grupo 7:** Daniela Carrera Pérez de Juan · Raquel Castiñeiras Ameneiro · Tomás Hevia Pedrosa · Pedro Romero Comesaña
 
 ## 1. Descripción del proyecto
 
@@ -37,6 +38,8 @@ El proyecto combina bases de datos relacionales, documentales y una arquitectura
 | python/prototipo.py | Generación, limpieza y análisis de datos |
 | python/requirements.txt | Dependencias del prototipo |
 | python/README_PYTHON.md | Documentación específica de Python |
+| docs/arquitectura.md | Diagrama de arquitectura propuesta (Producción vs. Prototipo) |
+| docs/manifiesto_esquemas.md | Manifiesto de rutas, esquemas y particionado del lago de datos |
 | .gitignore | Exclusión de archivos innecesarios |
 | README.md | Documentación general del proyecto |
 
