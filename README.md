@@ -38,7 +38,6 @@ El proyecto combina bases de datos relacionales, documentales y una arquitectura
 | python/prototipo.py | Generación, limpieza y análisis de datos |
 | python/requirements.txt | Dependencias del prototipo |
 | python/README_PYTHON.md | Documentación específica de Python |
-| docs/arquitectura.md | Diagrama de arquitectura propuesta (Producción vs. Prototipo) |
 | .gitignore | Exclusión de archivos innecesarios |
 | README.md | Documentación general del proyecto |
 
