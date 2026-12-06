@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Archivos generados por Python
+lago/
+__pycache__/
+*.pyc
+.venv/
+
+# Credenciales y configuración privada
+.env
+.env.*
+!.env.example
