@@ -5,6 +5,7 @@ y reproduce localmente un lago Bronze/Silver/Gold sin conexión a Neon ni Atlas.
 ## Ejecutar
 Python 3.11 o superior (probado con 3.12.16), DuckDB 2.0.1.
 ```
+cd python
 python -m pip install -r requirements.txt
 python prototipo.py
 ```
