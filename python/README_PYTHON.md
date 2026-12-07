@@ -9,7 +9,7 @@ cd python
 python -m pip install -r requirements.txt
 python prototipo.py
 ```
-El segundo comando genera el lago desde cero si no existe. En ejecuciones
+El último comando genera el lago desde cero si no existe. En ejecuciones
 posteriores sobrescribe sus ficheros propios. No borrar archivos de otros proyectos.
 No subir la carpeta lago/ ni credenciales al repositorio.
 
