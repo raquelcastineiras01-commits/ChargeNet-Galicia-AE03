@@ -41,6 +41,10 @@ El proyecto combina bases de datos relacionales, documentales y una arquitectura
 | .gitignore | Exclusión de archivos innecesarios |
 | README.md | Documentación general del proyecto |
 
+- `sql/`: scripts SQL para la creación y consulta de la base de datos PostgreSQL.
+- `mongo/`: documentos, validadores y consultas de agregación de MongoDB.
+- `python/`: prototipo de procesamiento de datos con Python y DuckDB.
+
 ## 4. Ejecución de PostgreSQL
 
 Conectarse mediante DBeaver a una base de datos PostgreSQL de Neon destinada a pruebas.
