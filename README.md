@@ -191,3 +191,74 @@ No se incluyen contraseñas, credenciales de conexión ni claves de acceso a Pos
 
 Los datos generados no corresponden a usuarios reales.
 
+## 12. Código utilizado durante la presentación
+
+### Modelo relacional: PostgreSQL
+
+- [Creación del modelo relacional](sql/relacional.sql)
+- [Generación de datos sintéticos](sql/datos.sql)
+- [Consultas P1 y P2](sql/consultas.sql)
+
+### Modelo documental: MongoDB Atlas
+
+- [Creación de colecciones y validación JSON Schema](mongo/mongo_01_validador.js)
+- [Generación de documentos](mongo/mongo_02_datos.js)
+- [Comprobación del validador](mongo/mongo_03_prueba_validador.js)
+- [Pipelines de agregación](mongo/mongo_04_pipelines.js)
+- [Índices y análisis de rendimiento mediante explain](mongo/mongo_05_indice_explain.js)
+
+### Demostración del prototipo: Python y DuckDB
+
+El código utilizado para la demostración práctica se encuentra
+en el archivo [prototipo.py](python/prototipo.py).
+
+Para reproducir la demostración, ejecutar desde la raíz
+del repositorio:
+
+```bash
+cd python
+python -m pip install -r requirements.txt
+python prototipo.py
+```
+
+La ejecución permite reproducir:
+
+- Generación de datos sintéticos mediante la semilla 42.
+- Construcción de las capas Bronze, Silver y Gold.
+- Aplicación de las reglas de calidad.
+- Ejecución de las cinco consultas de negocio.
+- Exportación de los resultados a archivos CSV.
+- Medición de los tiempos de ejecución.
+
+Durante la presentación se mostraron especialmente:
+
+**P4. Estimación de pérdidas económicas por averías**
+
+Cruce de los datos comerciales de sesiones y pagos con
+los datos técnicos de incidencias para estimar las pérdidas
+económicas de cada cargador.
+
+**P5. Disponibilidad de cargadores**
+
+Identificación de los cargadores disponibles en Santiago
+de Compostela, considerando su último estado y una
+antigüedad máxima de dos minutos.
+
+En la ejecución documentada se obtuvieron 144 cargadores
+disponibles, con un tiempo de consulta de 6,273 ms en DuckDB.
+
+La demostración se realiza localmente con datos sintéticos,
+sin necesidad de conectarse a PostgreSQL ni MongoDB Atlas.
+
+## 13. Distribución de la presentación
+
+La exposición del proyecto ChargeNet Galicia se distribuyó
+entre los cuatro integrantes del Grupo 7 de la siguiente manera:
+
+| Integrante | Diapositivas | Contenido presentado |
+|---|---|---|
+| Daniela Carrera Pérez de Juan | 1-3 y 12-13 | Presentación del negocio, estimación del volumen de datos, cinco preguntas de negocio, alternativas tecnológicas descartadas, escalabilidad y conclusiones. |
+| Tomás Hevia Pedrosa | 4-5 | Modelo relacional en PostgreSQL, modelo documental en MongoDB Atlas, consultas SQL, validación JSON Schema, pipelines de agregación, índices y análisis de rendimiento. |
+| Raquel Castiñeiras Ameneiro | 6-8 | Arquitectura Big Data, integración de fuentes, capas Bronze, Silver y Gold, reglas de calidad, formatos de almacenamiento, procesamiento batch y streaming, particionado y latencia. |
+| Pedro Romero Comesaña | 9-11 | Demostración del prototipo Python y DuckDB, ejecución del programa, generación y limpieza de datos, resultados de P4 y P5 e interpretación de los tiempos de respuesta. |
+
